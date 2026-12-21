@@ -15,7 +15,7 @@ export const SITE = {
   tagline: "Advise · Analyze · Achieve",
   domain: "yaaraconsultancyservices.com",
   url: configuredSiteUrl || "https://www.yaaraconsultancyservices.com",
-  founder: "Anakali Pawan Kalyan",
+  founder: "Anakali Pavan Kalyan",
   // Title as printed on the visiting card.
   founderRole: "Managing Partner & Business Setup Specialist",
   founderTitleLong:
@@ -25,6 +25,7 @@ export const SITE = {
 } as const;
 
 export const CONTACT = {
+  businessCardAddress: "Madhapur, Hyderabad, Telangana 500081",
   email: "pawan.ycs001@gmail.com",
   phone: "+91 83091 27360",
   phoneHref: "tel:+918309127360",
@@ -53,7 +54,7 @@ export const CONTACT = {
  * resolves them within 21 days (maximum 2 months).
  */
 export const GRIEVANCE_OFFICER = {
-  name: "Anakali Pawan Kalyan",
+  name: "Anakali Pavan Kalyan",
   role: "Grievance Officer & Managing Partner",
   email: "pawan.ycs001@gmail.com",
   phone: CONTACT.phone,

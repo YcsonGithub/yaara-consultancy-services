@@ -1,29 +1,6 @@
-import type { Metadata } from "next";
-import { PageHero } from "@/components/site/section";
+import { PageHero, CtaBand } from "@/components/site/section";
 import { ComplianceCalendarFull } from "./calendar-full";
 import { SITE } from "@/lib/site";
+export const metadata={title:"Compliance planner — monthly filing reference",description:"Browse indicative GST, TDS, ITR, ROC and advance-tax dates by month. Confirm your applicable deadlines before relying on this planner.",alternates:{canonical:`${SITE.url}/resources/compliance-calendar`}};
+export default function CalendarPage(){return <><PageHero eyebrow="THE BUSINESS DESK / COMPLIANCE PLANNER" title={<>A little planning.<br /><em>A lot less last-minute.</em></>} intro="A working reference for common filing dates. Browse by month and category to start the conversation about your business’s compliance schedule." scene="calendar"/><div className="calendar-workspace"><ComplianceCalendarFull/></div><CtaBand title="Build a calendar around your business." desc="Talk to us about the filings, records and dates relevant to your registrations and circumstances."/></>;}
 
-export const metadata: Metadata = {
-  title: "Compliance Calendar — GST, TDS, ITR, ROC Deadlines",
-  description:
-    "A live, always-current compliance calendar for Indian founders. GST, TDS, ITR, advance tax and ROC deadlines for the next 12 months — with countdowns, filtering and a month-grid view.",
-  alternates: { canonical: `${SITE.url}/resources/compliance-calendar` },
-};
-
-export default function ComplianceCalendarPage() {
-  return (
-    <>
-      <PageHero
-        eyebrow="Resources · Compliance Calendar"
-        title={
-          <>
-            Every deadline that matters.{" "}
-            <span className="italic font-light">In one place.</span>
-          </>
-        }
-        intro="GST, TDS, ITR, advance tax and ROC — the dates you can't afford to miss. Bookmark this page; we keep it current."
-      />
-      <ComplianceCalendarFull />
-    </>
-  );
-}

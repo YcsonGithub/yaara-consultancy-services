@@ -93,8 +93,8 @@ export function ConsultationForm({ variant = "light" }: { variant?: "light" | "d
     <div
       className={
         onDark
-          ? "mx-auto w-full max-w-2xl rounded-xl border border-paper/15 bg-paper p-5 text-ink shadow-[0_30px_70px_-30px_rgba(0,0,0,0.6)] sm:p-8"
-          : "mx-auto w-full max-w-2xl rounded-xl border border-border bg-card p-5 shadow-[0_18px_44px_-26px_rgba(14,42,71,0.3)] sm:p-8"
+          ? "consultation-form-shell w-full text-ink"
+          : "consultation-form-shell w-full"
       }
     >
       {done ? (
@@ -103,7 +103,6 @@ export function ConsultationForm({ variant = "light" }: { variant?: "light" | "d
         <form
           onSubmit={onSubmit}
           className="space-y-5"
-          noValidate
           data-analytics-form="consultation"
         >
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
@@ -167,7 +166,7 @@ export function ConsultationForm({ variant = "light" }: { variant?: "light" | "d
               <Clock className="h-3 w-3 text-gold-ink" /> 1-day reply
             </span>
             <span className="inline-flex items-center gap-1.5 font-mono text-[0.7rem] text-muted-foreground">
-              <ShieldCheck className="h-3 w-3 text-gold" /> Encrypted & private
+              <ShieldCheck className="h-3 w-3 text-gold" /> Used to respond to your enquiry
             </span>
             <span className="inline-flex items-center gap-1.5 font-mono text-[0.7rem] text-muted-foreground">
               <MessageCircle className="h-3 w-3 text-gold" /> WhatsApp follow-up

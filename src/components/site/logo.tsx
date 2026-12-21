@@ -38,7 +38,7 @@ export function YaaraLogo({
         sizes={`${height}px`}
       />
       <span className={cn("flex min-w-0 flex-col leading-none", onDark ? "text-paper" : "text-ink")}>
-        <span className="font-serif text-[1.08rem] font-semibold tracking-[-0.02em]">Yaara</span>
+        <span className="font-serif text-[1.22rem] font-medium tracking-[0.14em]">YAARA</span>
         <span className={cn("mt-1 font-mono text-[0.54rem] font-medium uppercase tracking-[0.14em]", onDark ? "text-paper/65" : "text-muted-foreground")}>
           Consultancy Services
         </span>

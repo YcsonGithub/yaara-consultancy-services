@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Work_Sans, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
+import "./design.css";
+import { ReadingProgress } from "@/components/site/finance-scene";
 import { Toaster } from "@/components/ui/toaster";
 import { SiteHeader } from "@/components/site/header";
 import { SiteFooter } from "@/components/site/footer";
@@ -197,6 +199,7 @@ export default function RootLayout({
         </a>
 
         <div className="flex min-h-screen flex-col">
+          <ReadingProgress />
           <SiteHeader />
           <main id="main-content" tabIndex={-1} className="flex-1">
             {children}
